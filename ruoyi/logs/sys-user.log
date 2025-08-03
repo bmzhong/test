@@ -1,0 +1,8 @@
+13:51:54.572 [schedule-pool-2] INFO  sys-user - [run,109] - [127.0.0.1]内网IP[admin][Success][登录成功]
+14:02:15.079 [Thread-25] INFO  sys-user - [shutdownSpringSessionValidationScheduler,45] - ====关闭会话验证任务====
+14:02:15.080 [Thread-25] INFO  sys-user - [shutdownAsyncManager,62] - ====关闭后台任务任务线程池====
+14:02:15.081 [Thread-25] INFO  sys-user - [shutdownEhCacheManager,75] - ====关闭缓存====
+14:02:25.912 [Thread-35] INFO  sys-user - [shutdownAsyncManager,62] - ====关闭后台任务任务线程池====
+14:02:25.933 [Thread-35] INFO  sys-user - [shutdownEhCacheManager,75] - ====关闭缓存====
+14:02:32.135 [Thread-41] INFO  sys-user - [shutdownAsyncManager,62] - ====关闭后台任务任务线程池====
+14:02:32.136 [Thread-41] INFO  sys-user - [shutdownEhCacheManager,75] - ====关闭缓存====
